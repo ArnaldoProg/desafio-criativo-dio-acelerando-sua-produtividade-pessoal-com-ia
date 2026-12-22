@@ -1,2 +1,21 @@
-# desafio-criativo-dio-acelerando-sua-produtividade-pessoal-com-ia
-Projeto desenvolvido para o Desafio Criativo DIO - Acelerando Sua Produtividade Pessoal com IA. O objetivo é utilizar inteligência artificial para criar um cronograma semanal de tarefas para programadores juniores de jogos, facilitando a organização, o planejamento e a produtividade da equipe.
+# Desafio Criativo DIO - Acelerando Sua Produtividade Pessoal com IA
+
+## Intenção:
+Quero que gere um cronograma para programadores de jogos.
+
+## Contexto:
+É uma empresa pequena que desenvolve pequenos jogos para plataformas digitais, tendo trabalhadores de nível júnior.
+
+## Formato de Saída:
+O Conteúdo deve ser no formato de tabela visual, no estilo planilha (não quero um arquivo pra planilha), com linhas e colunas desenhadas em cada célula, visíveis, com cada seção separada, cores de fundo, tendo:
+
+- Os cargos
+- O que fazer
+- Prazo de entrega
+- Como fazer
+
+## Restrições:
+Precisa ser uma tabela curta de no máximo 15 linhas, evite trabalhos complexos e linguagem complexa, já que se trata de juniores.
+
+## Objetivo:
+Que os programadores tenham uma orientação durante a semana e consigam desempenhar melhor.
